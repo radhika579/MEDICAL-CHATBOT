@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Medical RAG Chat</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <main class="chat-shell" aria-label="Medical chat">
+    <header class="chat-header">
+      <div class="doctor-profile" aria-label="Assistant profile">
+        <div class="doctor-avatar" aria-hidden="true">
+          <svg viewBox="0 0 24 24" class="avatar-icon" role="img">
+            <path d="M12 21a7 7 0 0 0 7-7v-3a7 7 0 0 0-14 0v3a7 7 0 0 0 7 7Z"></path>
+            <path d="M9 10h6"></path>
+            <path d="M12 7v6"></path>
+          </svg>
+          <span class="status-dot"></span>
+        </div>
+        <div class="doctor-copy">
+          <h1>Dr. Mira</h1>
+          <p>Medical reference assistant</p>
+        </div>
+      </div>
+      <p class="care-note">For urgent symptoms, contact local emergency services.</p>
+    </header>
+
+    <section id="messages" class="message-list" aria-live="polite" aria-label="Conversation">
+      <div class="day-marker">Today</div>
+
+      <article class="message-row assistant">
+        <div class="message-avatar" aria-hidden="true">Dr</div>
+        <div class="message-stack">
+          <div class="message-bubble">
+            <p>Hello, I am here with you. Tell me what you would like to understand, and I will answer gently and clearly.</p>
+          </div>
+          <time class="message-time">Ready</time>
+        </div>
+      </article>
+    </section>
+
+    <footer class="composer-bar">
+      <form id="chat-form" class="composer" autocomplete="off">
+        <label class="sr-only" for="message-input">Medical question</label>
+        <textarea
+          id="message-input"
+          name="message"
+          rows="1"
+          placeholder="Ask about symptoms, conditions, or medical terms..."
+          maxlength="1200"
+          required
+        ></textarea>
+        <button id="send-button" class="send-button" type="submit" aria-label="Send message">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="m22 2-7 20-4-9-9-4Z"></path>
+            <path d="M22 2 11 13"></path>
+          </svg>
+        </button>
+      </form>
+      <p id="status-line" class="status-line">Take your time. Share what is on your mind.</p>
+    </footer>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
