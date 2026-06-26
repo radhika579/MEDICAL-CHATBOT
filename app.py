@@ -98,7 +98,7 @@ class ChatbotRequestHandler(SimpleHTTPRequestHandler):
 
 
 def run_server():
-    host = os.environ.get("HOST", "127.0.0.1")
+    host = os.environ.get("HOST", "0.0.0.0")
     port = int(os.environ.get("PORT", "8000"))
     server = ThreadingHTTPServer((host, port), ChatbotRequestHandler)
     print(f"Medical RAG chatbot UI running at http://{host}:{port}")

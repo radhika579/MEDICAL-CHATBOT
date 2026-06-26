@@ -1,0 +1,11 @@
+.git
+.agents
+.codex
+.superdesign
+__pycache__
+*.pyc
+.env
+.env.*
+server.log
+server.err
+logs
