@@ -52,7 +52,9 @@ Thumbs.db
 
 # Data & Models
 *.pdf
-data/
+!data/
+!data/**
+
 vectors/
 embeddings/
 *.faiss
